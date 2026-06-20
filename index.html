@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>happy birthday dj</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Permanent+Marker&family=Special+Elite&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- floating petals/grain layer -->
+<div class="petal-field" id="petalField" aria-hidden="true"></div>
+
+<!-- ============ INTRO / NEEDLE DROP ============ -->
+<section class="intro" id="intro">
+  <div class="vinyl-wrap">
+    <div class="vinyl" id="vinyl">
+      <div class="vinyl-label">
+        <span>SOUR</span>
+        <span class="vinyl-label-small">for diya, vol. 1</span>
+      </div>
+    </div>
+    <div class="tonearm" id="tonearm"></div>
+  </div>
+  <p class="intro-eyebrow">press play to begin</p>
+  <h1 class="intro-title">happy birthday<br>diya</h1>
+  <button class="needle-btn" id="startBtn">drop the needle ♡</button>
+</section>
+
+<!-- ============ MAIN CONTENT (hidden until needle drops) ============ -->
+<main class="record" id="mainContent">
+
+  <!-- track 1: scrapbook -->
+  <section class="page" id="scrapbook">
+    <p class="track-label">track 01</p>
+    <h2 class="page-title">a very biased<br>photo album</h2>
+    <p class="page-sub">click a polaroid to interact</p>
+
+    <div class="corkboard" id="board">
+      <span class="doodle doodle-star d1" aria-hidden="true">✦</span>
+      <span class="doodle doodle-heart d2" aria-hidden="true">♡</span>
+      <span class="doodle doodle-scribble d3" aria-hidden="true">~~~</span>
+      <span class="doodle doodle-star d4" aria-hidden="true">✧</span>
+      <span class="doodle doodle-heart d5" aria-hidden="true">♡</span>
+      <span class="doodle doodle-note d6" aria-hidden="true">est. junior yr</span>
+      <span class="doodle doodle-note d7" aria-hidden="true">11/10 best duo</span>
+      <svg class="cork-string" viewBox="0 0 600 220" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M70,60 C160,140 230,20 300,90 S 470,160 540,70" />
+      </svg>
+
+      <figure class="polaroid big p1" data-rot="-5" tabindex="0">
+        <span class="tape tape-tl" aria-hidden="true"></span>
+        <div class="polaroid-photo ph1"><span class="ph-fallback">add photo 1</span></div>
+        <figcaption class="polaroid-cap">exhibit a</figcaption>
+      </figure>
+
+      <figure class="polaroid big p2" data-rot="4" tabindex="0">
+        <span class="tape tape-tr" aria-hidden="true"></span>
+        <div class="polaroid-photo ph2"><span class="ph-fallback">add photo 2</span></div>
+        <figcaption class="polaroid-cap">exhibit b</figcaption>
+      </figure>
+
+      <figure class="polaroid big p3" data-rot="-3" tabindex="0">
+        <span class="tape tape-tl" aria-hidden="true"></span>
+        <div class="polaroid-photo ph3"><span class="ph-fallback">add photo 3</span></div>
+        <figcaption class="polaroid-cap">exhibit c</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- track 1.5: side B - interests track listing -->
+  <section class="page page-sideb" id="sideB">
+    <p class="track-label">side B — the deluxe edition</p>
+    <h2 class="page-title">a track listing<br>of diya</h2>
+    <p class="page-sub">tap a track to play the liner notes.</p>
+
+    <div class="sleeve">
+      <span class="advisory" aria-hidden="true">PARENTAL ADVISORY<br><strong>diya's favourite things</strong></span>
+
+      <ol class="tracklist" id="tracklist">
+        <li class="track" data-track="1">
+          <button class="track-row" aria-expanded="false">
+            <span class="track-num">01</span>
+            <span class="track-name">coffee</span>
+            <span class="track-time">3:17</span>
+          </button>
+          <p class="track-note">caffeine &amp; the one thing saving diya on her late night study sessions</p>
+        </li>
+        <li class="track" data-track="2">
+          <button class="track-row" aria-expanded="false">
+            <span class="track-num">02</span>
+            <span class="track-name">donuts</span>
+            <span class="track-time">2:48</span>
+          </button>
+          <p class="track-note">diya's idea of a balanced breakfast, which is absolutely VALID</p>
+        </li>
+        <li class="track" data-track="3">
+          <button class="track-row" aria-expanded="false">
+            <span class="track-num">03</span>
+            <span class="track-name">purple</span>
+            <span class="track-time">3:55</span>
+          </button>
+          <p class="track-note">favorite color. ofcourse it is. she's a purple, OR kinda girlie</p>
+        </li>
+        <li class="track" data-track="4">
+          <button class="track-row" aria-expanded="false">
+            <span class="track-num">04</span>
+            <span class="track-name">italy</span>
+            <span class="track-time">4:02</span>
+          </button>
+          <p class="track-note">future home, current obsession, will mention unprompted</p>
+        </li>
+        <li class="track" data-track="5">
+          <button class="track-row" aria-expanded="false">
+            <span class="track-num">05</span>
+            <span class="track-name">french</span>
+            <span class="track-time">2:59</span>
+          </button>
+          <p class="track-note"></p>
+        </li>
+        <li class="track" data-track="6">
+          <button class="track-row" aria-expanded="false">
+            <span class="track-num">06</span>
+            <span class="track-name">ferrari</span>
+            <span class="track-time">3:33</span>
+          </button>
+          <p class="track-note">if it's not red and Italian, what's even the point</p>
+        </li>
+        <li class="track" data-track="7">
+          <button class="track-row" aria-expanded="false">
+            <span class="track-num">07</span>
+            <span class="track-name">charles leclerc</span>
+            <span class="track-time">4:44</span>
+          </button>
+          <p class="track-note">the situationship she has never technically met</p>
+        </li>
+        <li class="track" data-track="8">
+          <button class="track-row" aria-expanded="false">
+            <span class="track-num">08</span>
+            <span class="track-name">france</span>
+            <span class="track-time">3:10</span>
+          </button>
+          <p class="track-note">for when Italy is, tragically, fully booked</p>
+        </li>
+        <li class="track" data-track="9">
+          <button class="track-row" aria-expanded="false">
+            <span class="track-num">09</span>
+            <span class="track-name">business</span>
+            <span class="track-time">3:21</span>
+          </button>
+          <p class="track-note">my GOAT</p>
+        </li>
+        <li class="track" data-track="10">
+          <button class="track-row" aria-expanded="false">
+            <span class="track-num">10</span>
+            <span class="track-name">finance</span>
+            <span class="track-time">5:08</span>
+          </button>
+          <p class="track-note">she'll be rich, i'll just be very proud and slightly invited</p>
+        </li>
+      </ol>
+
+      <p class="sleeve-footnote">all tracks written, performed &amp; lived by diya. </p>
+    </div>
+  </section>
+
+  <!-- track 2: the locked letter -->
+  <section class="page page-letter" id="letterSection">
+    <p class="track-label">track 02 — the letter</p>
+    <h2 class="page-title">open when<br>you're ready</h2>
+    <span class="tour-stamp" aria-hidden="true">GUTS<br>WORLD TOUR<br><span class="tour-stamp-sub">est. 2023</span></span>
+
+    <div class="envelope-zone" id="envelopeZone">
+      <div class="envelope" id="envelope">
+        <div class="envelope-flap"></div>
+        <div class="envelope-body">
+          <span class="envelope-stamp">♡</span>
+          <span class="envelope-to">to: diya<br><span class="envelope-to-small">happy birthday, genius</span></span>
+        </div>
+      </div>
+      <p class="envelope-hint">tap the envelope</p>
+    </div>
+
+    <article class="letter" id="letterPaper" hidden>
+      <p class="letter-line">Dear DJ Spaghetti,</p>
+      <p class="letter-line">If I knew I was getting a 5'2 whirlwind of a girl as my birthday wish of a best friend, I would've lost my shit. No kidding.</p>
+      <p class="letter-line">You're 17 now (the PEAK Olivia Rodrigo age btw) and I'm so excited to navigate life with you, and I hope that what started in junior year of our highschool becomes so much more as we continue to graduate not just highschool but also university.</p>
+      <p class="letter-line">You're the person who's taught me that it's okay to chill sometimes in life, and that I can always ask for help when I do need it. You'll always be special to me — not just because we're the BEST duo (ofc we are), but because you're one of the most meaningful people I've met in my life.</p>
+      <p class="letter-line">Okay, I keep telling you how awesome you are, so just enjoy the donuts, man.</p>
+      <p class="letter-line letter-signoff">Happy birthday bud, love you to the moon and back.<br>— Pasta noushki</p>
+    </article>
+  </section>
+
+  <!-- track 3: closer -->
+  <section class="page page-outro" id="outro">
+    <p class="track-label">track 03 — outro</p>
+    <p class="lyric-quote">2+2 = 5 and you're my best friend for life —<br>(okay yes i altered the lyrics but WHAT CAN I DO OR doesn't have ANY friendship songs<em></em> atleast ones that i can think of)</p>
+    <h2 class="page-title outro-title">brutal? no.<br>this was kind of sweet.</h2>
+    <p class="outro-sub">happy birthday, diya. here's to another year of us being best friends</p>
+    <button class="replay-btn" id="replayBtn">play it again ↻</button>
+    <p class="outro-credits">a record by pasta noushki · side a &amp; side b · all rights reserved, pasta and coffee payment due</p>
+  </section>
+
+</main>
+
+<audio id="bgAudio" loop preload="none">
+  <!-- optional: point this at an mp3 you have rights to use -->
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
